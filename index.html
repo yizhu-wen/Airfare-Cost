@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>旅程凭证 · Airfare-Cost</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, "Noto Sans CJK SC", sans-serif;
+      background: #f5f5ef;
+      color: #182e2a;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; }
+    main {
+      width: min(100% - 2rem, 48rem);
+      margin: clamp(2.5rem, 9vw, 7rem) auto;
+    }
+    h1 {
+      font-size: clamp(2.25rem, 7vw, 4rem);
+      line-height: 1.15;
+      margin: 0 0 1.75rem;
+    }
+    ul {
+      padding: 0;
+      margin: 0;
+      list-style: none;
+      display: grid;
+      gap: 0.875rem;
+    }
+    li {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      padding: clamp(1rem, 4vw, 1.75rem);
+      border: 1px solid #cfdbd2;
+      border-radius: 1rem;
+      background: #fff;
+    }
+    h2 { margin: 0 0 0.35rem; font-size: 1.25rem; }
+    p { margin: 0; color: #475d54; }
+    .actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    a {
+      display: inline-block;
+      padding: 0.6rem 0.9rem;
+      border-radius: 0.5rem;
+      color: #174c3c;
+      font-weight: 600;
+    }
+    a:hover { background: #e6f0eb; }
+    a:focus-visible { outline: 3px solid #247258; outline-offset: 3px; }
+    .open { background: #174c3c; color: #fff; text-decoration: none; }
+    .open:hover { background: #23644f; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>旅程凭证</h1>
+    <ul>
+      <li>
+        <div>
+          <h2>酒店预订凭证</h2>
+          <p lang="en">Hilton Los Angeles / Universal City</p>
+        </div>
+        <div class="actions">
+          <a class="open" href="./StayFolio_Hilton%20Los%20Angeles%20Universal%20City_2.pdf" aria-label="打开酒店预订凭证 PDF">打开 PDF</a>
+          <a href="./StayFolio_Hilton%20Los%20Angeles%20Universal%20City_2.pdf" download aria-label="下载酒店预订凭证 PDF">下载</a>
+        </div>
+      </li>
+      <li>
+        <div>
+          <h2>机票收据</h2>
+        </div>
+        <div class="actions">
+          <a class="open" href="./flight_receipt.pdf" aria-label="打开机票收据 PDF">打开 PDF</a>
+          <a href="./flight_receipt.pdf" download aria-label="下载机票收据 PDF">下载</a>
+        </div>
+      </li>
+    </ul>
+  </main>
+</body>
+</html>
